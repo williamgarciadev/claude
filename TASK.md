@@ -20,6 +20,9 @@ _(ninguna en este momento)_
   (FastAPI + SQLModel + SQLite + bcrypt, CRUD completo). Marcadas como
   `[VERIFICAR]` versión de Python y política mínima de password.
   Próximo paso del flujo: correr `/generate-prp INITIAL.md`.
+- [x] `2026-05-19` Fijar decisiones pendientes en `INITIAL.md`:
+  Python 3.12 y política mínima de password ≥ 8 caracteres. Sin más
+  `[VERIFICAR]` pendientes para esta feature.
 
 ## Pendientes conocidas
 

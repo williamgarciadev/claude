@@ -58,11 +58,11 @@ regenerar el PRP para incorporarlo.
 
 ## OTHER CONSIDERATIONS:
 
-- **Versión de Python: [VERIFICAR]** — sin preferencia explícita del
-  usuario; usar 3.11+ por defecto salvo indicación contraria.
-- **`venv_linux` no existe todavía** en el repo. El PRP debe crearlo
-  (`python -m venv venv_linux`), activarlo y usarlo para `pip install`
-  y para correr `pytest`. Agregar `venv_linux/` a `.gitignore`.
+- **Versión de Python: 3.12.**
+- **`venv_linux` no existe todavía** en el repo. El PRP debe crearlo con
+  Python 3.12 (`python3.12 -m venv venv_linux`), activarlo y usarlo para
+  `pip install` y para correr `pytest`. Agregar `venv_linux/` a
+  `.gitignore`.
 - **`.env.example`** en la raíz con:
   ```
   DATABASE_URL=sqlite:///./users.db
@@ -73,9 +73,9 @@ regenerar el PRP para incorporarlo.
 - **Seguridad de contraseñas:**
   - Hashear con `passlib.hash.bcrypt` antes de persistir.
   - `UserRead` jamás incluye `password` ni `password_hash`.
-  - **Política mínima de password: [VERIFICAR]** — sin política definida
-    por el usuario; aplicar mínimo razonable (longitud ≥ 8) y dejar
-    documentado para revisión.
+  - **Política mínima de password:** longitud ≥ 8 caracteres. Validar
+    en `UserCreate` y `UserUpdate` con un validador pydantic; password
+    más corta → 422.
 - **Email duplicado:** índice único en la columna `email`; capturar
   `IntegrityError` de SQLAlchemy y traducirlo a `HTTPException(409)`.
 - **Estructura del paquete** (cada archivo < 500 LOC, regla de CLAUDE.md):
