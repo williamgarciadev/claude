@@ -16,6 +16,10 @@ _(ninguna en este momento)_
 - [x] `2026-05-19` Crear `PLANNING.md` y `TASK.md` base alineados con la
   estructura real del repo (template de Context Engineering, no app
   FastAPI). Stack por defecto Python + FastAPI registrado en `PLANNING.md`.
+- [x] `2026-05-19` Redactar `INITIAL.md` para API de usuarios
+  (FastAPI + SQLModel + SQLite + bcrypt, CRUD completo). Marcadas como
+  `[VERIFICAR]` versión de Python y política mínima de password.
+  Próximo paso del flujo: correr `/generate-prp INITIAL.md`.
 
 ## Pendientes conocidas
 
