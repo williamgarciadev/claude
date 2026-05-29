@@ -1,0 +1,26 @@
+{
+  "_comment": "Merge these hooks into your project .claude/settings.json. Paths assume the default ./memory layout. The Living System: load on start, survive compaction, save on end.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          { "type": "command", "command": "bash \"${CLAUDE_PROJECT_DIR}/memory/hooks/session-start.sh\"" }
+        ]
+      }
+    ],
+    "PreCompact": [
+      {
+        "hooks": [
+          { "type": "command", "command": "bash \"${CLAUDE_PROJECT_DIR}/memory/hooks/pre-compact.sh\"" }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "hooks": [
+          { "type": "command", "command": "bash \"${CLAUDE_PROJECT_DIR}/memory/hooks/session-end.sh\"" }
+        ]
+      }
+    ]
+  }
+}
