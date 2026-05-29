@@ -3,3 +3,6 @@ venv_linux
 __pycache__
 .ruff_cache
 .pytest_cache
+
+# Cloned external repos used as research material (not part of this project)
+research-repos/
